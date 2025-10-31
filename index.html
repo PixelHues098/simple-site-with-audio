@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blue - A Romantic Theme</title>
+  <style>
+    /* General Page Styling */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #001f3f, #003366, #336699);
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    /* Header Section */
+    header {
+      padding: 60px 20px;
+      background: rgba(0, 0, 50, 0.4);
+      backdrop-filter: blur(8px);
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      letter-spacing: 3px;
+      color: #a4d7ff;
+      text-shadow: 0 0 10px #66aaff;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #cfe8ff;
+    }
+
+    /* Gallery Section */
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .gallery img {
+      width: 280px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(173, 216, 230, 0.5);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(173, 216, 230, 0.8);
+    }
+
+    /* Footer */
+    footer {
+      padding: 20px;
+      font-size: 0.9em;
+      background: rgba(0, 0, 50, 0.4);
+      color: #a4d7ff;
+    }
+
+    /* Soft floating animation for romantic touch */
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+      100% { transform: translateY(0); }
+    }
+
+    header h1, header p {
+      animation: float 3s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body>
+  <!-- Background Music -->
+  <audio autoplay loop>
+    <source src="yung kai - blue.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Header Section -->
+  <header>
+    <h1>Blue by Yung Kai</h1>
+    <p>A Romantic, Dreamy Vibe in Every Note</p>
+  </header>
+
+  <!-- Image Gallery Section -->
+  <section class="gallery">
+  <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=60" alt="Romantic View">
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60" alt="Blue Ocean">
+  <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=60" alt="Couple Moment">
+  <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=800&q=60" alt="Romantic Sky">
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>Made with 💙 by Nicko | Background music: Blue - Yung Kai</p>
+  </footer>
+</body>
+</html>
